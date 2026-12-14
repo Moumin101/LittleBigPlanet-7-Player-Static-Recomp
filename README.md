@@ -39,6 +39,7 @@ The entire purpose of this project was to be able to run LittleBigPlanet on Wind
   <img width="2157" height="1348" alt="7PresentPlayers" src="https://github.com/user-attachments/assets/92231f33-cd34-4472-8d0d-3daa1ab90b09" />
 
 <img width="352" height="282" alt="image" src="https://github.com/user-attachments/assets/3cab92df-b424-4e6d-a88f-10f2988ac692" />
+
 (yes this means that the score pie also supports up to 7 players)
 
 
@@ -51,6 +52,7 @@ The entire purpose of this project was to be able to run LittleBigPlanet on Wind
 
 ##FUNCTIONS THAT WORK
 <img width="766" height="422" alt="image" src="https://github.com/user-attachments/assets/55f57574-b6d8-4202-9a3c-5208b7e77a05" />
+
 Level Importing
 
 <img width="1838" height="1040" alt="Screenshot 2026-12-12 143049" src="https://github.com/user-attachments/assets/cca43ea0-7980-4df3-87e7-744f53c38a35" />
