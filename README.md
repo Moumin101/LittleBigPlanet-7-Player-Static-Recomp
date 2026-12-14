@@ -7,7 +7,7 @@ This project is currently WIP: a native Windows (Direct3D 12) static recompilati
 
 -Yes, this project was developed using AI. If this is something that does not tickle your fancy, you are completely free to not download it and use it. Unfortunately, in today's day and age, more and more people are using AI, and it has gotten to a point that when it comes down to working on projects, having an AI assist you in your work/handle extremely complicated tasks [while ensuring you give it the correct DATA and instructions, not some "hello claude. here are the files for gta6 from xbox. make it run on pc with no mistakes], makes tasks much easier.
 
--The PlayStation 3 is one of the most complicated pieces of hardware architecture out there, and not using AI would have extended this project to years. I'm no fan of AI either, but considering what I have to do in my field +  my future, I don't really have much of a choice but to learn and truly discover what it's capable of. If you're someone who has managed to excel and continues to excel in this AI age, good for you, and I hope I can somehow reach your height one day.
+-The PlayStation 3 is one of the most complicated pieces of hardware architecture out there, and not using AI would have extended this project to years. I'm no fan of AI either, but considering what I have to do in my field +  my future, I don't really have much of a choice but to learn and truly discover what it's capable of. If you're someone who has managed to excel and continues to excel in this AI era, good for you, and I hope I can somehow reach your height one day.
 
 -Of course, every time a change is made, I make sure to learn what was changed and why (instead of accepting every change blindly).
 
@@ -28,7 +28,7 @@ The entire purpose of this project was to be able to run LittleBigPlanet on Wind
 
 ## PLEASE PROVIDE YOUR OWN COPY OF THE GAME
 
-- This project contains zero files related to the actual game. The installer provided creates an .exe that patches your game content to be able to run on PC.
+- This project contains zero files related to the actual game. The installer (when it's released) provided creates an .exe that patches your game content to be able to run on PC.
 - (installer doesn't exist just yet. I'm workin on it, and this will be the only thing made without AI)
 
 ## A FEW EXTRA FEATURES
@@ -79,7 +79,10 @@ Player 1 USB Keyboard chatting (can be enabled by pressing the "/" key (so like 
 --not yet, though I'd say that I'm about 85% done w/this.
 
 ## STILL IN DEVELOPMENT
---Online support.
+--Online support (Currently in: Testing Phase)
+
+--From what I've gathered from testing, it's possible to use RPCN to connect to custom servers (which is crazy), and I've been able to successfully connect to a custom server.
+--It uses Patchwork's security protection, so if you plan on playing with friends, make sure that they have the correct room password.
 
 ## Credits
 
