@@ -43,7 +43,9 @@ The entire purpose of this project was to be able to run LittleBigPlanet on Wind
 (yes this means that the score pie also supports up to 7 players)
 
 https://youtu.be/VJN-LZO8U8g?si=tUYnjff8M94Ctn6n
+
 (Gameplay footage from an earlier slightly less stable build)
+
 (All players in the video are controlled with one controller.)
 
 
