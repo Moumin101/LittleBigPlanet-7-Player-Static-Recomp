@@ -9,9 +9,9 @@ This project is currently WIP: a native Windows (Direct3D 12) static recompilati
 
 -The PlayStation 3 is one of the most complicated pieces of hardware architecture out there, and not using AI would have extended this project to years. I'm no fan of AI either, but considering what I have to do in my field +  my future, I don't really have much of a choice but to learn and truly discover what it's capable of. If you're someone who has managed to excel and continues to excel in this AI age, good for you, and I hope I can somehow reach your height one day.
 
--Of course, every time a change is made, I make sure to document what exactly was changed and why (So I can have a better understanding of what is going on, and not just accepting everything blindly) 
+-Of course, every time a change is made, I make sure to learn what was changed and why (instead of accepting every change blindly).
 
--The only parts of this project that are completely AI free are the patcher(installer? at this point I haven't fully decided either but it's going to be one or the other), and the in-game optional features
+-The only parts of this project that are completely AI free are the patcher(installer? at this point I haven't fully decided either but it's going to be one or the other).
 
 ## What's the purpose of this project?
 
