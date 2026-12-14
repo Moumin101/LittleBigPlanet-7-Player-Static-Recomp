@@ -42,6 +42,10 @@ The entire purpose of this project was to be able to run LittleBigPlanet on Wind
 
 (yes this means that the score pie also supports up to 7 players)
 
+https://youtu.be/VJN-LZO8U8g?si=tUYnjff8M94Ctn6n
+(Gameplay footage from an earlier slightly less stable build)
+(All players in the video are controlled with one controller.)
+
 
     
   2: Option to increase visual output from 720p ->1440p and Visual 60fps support
@@ -64,6 +68,8 @@ Player 1 USB Keyboard chatting (can be enabled by pressing the "/" key (so like 
 
 <img width="1897" height="1117" alt="Screenshot 2026-12-12 194959" src="https://github.com/user-attachments/assets/23d0dabf-f5a3-421d-b691-817262b626a1" />
 (Naming level descriptions/magic mouth dialog)
+
+
 
 
 ## Is there a release yet?
