@@ -89,6 +89,6 @@ Player 1 USB Keyboard chatting (can be enabled by pressing the "/" key (so like 
 - [ps3recomp](https://github.com/sp00nznet/ps3recomp) (MIT) -- the recompiler and runtime this builds on.
 - LittleBigPlanet is (c) Sony Interactive Entertainment / Media Molecule. FMOD is (c) Firelight Technologies. This project is not affiliated with or endorsed by them.
 - Claude for using ps3recomp to translate LitteBigPlanet to PC.
-  
+-Discord users BAUDELAIRE and COOLGAMER for testing out builds of the recomp (so I can use the performance logs to optimize the game run on as many laptops/PC's as possible)
 
 
