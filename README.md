@@ -71,7 +71,10 @@ Player 1 USB Keyboard chatting (can be enabled by pressing the "/" key (so like 
 <img width="1897" height="1117" alt="Screenshot 2026-12-12 194959" src="https://github.com/user-attachments/assets/23d0dabf-f5a3-421d-b691-817262b626a1" />
 (Naming level descriptions/magic mouth dialog)
 
+The ability to connect to a custom server of your choice.
 
+<img width="1918" height="1080" alt="image" src="https://github.com/user-attachments/assets/efc488a1-bcfe-46ef-a38e-b8ba67fc6b7f" />
+(Online Multiplayer has not been tested yet)
 
 
 ## Is there a release yet?
