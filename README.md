@@ -36,16 +36,37 @@ The entire purpose of this project was to be able to run LittleBigPlanet on Wind
 - A few features that were created and added to this game are:
   
   1: Up to 7-Player multiplayer! [Play LittleBigPlanet in a way it wasn't meant to be played!]
-  
-  2: Option to increase visual output from 720p ->1440p (as long as your device is strong enough)
+  <img width="2157" height="1348" alt="7PresentPlayers" src="https://github.com/user-attachments/assets/92231f33-cd34-4472-8d0d-3daa1ab90b09" />
 
-  3: Visual 60fps (The game will visually look like its running at 60fps, but will still internally run at 30fps)
-  
+<img width="352" height="282" alt="image" src="https://github.com/user-attachments/assets/3cab92df-b424-4e6d-a88f-10f2988ac692" />
+(yes this means that the score pie also supports up to 7 players)
 
 
-## What is here
+    
+  2: Option to increase visual output from 720p ->1440p and Visual 60fps support
 
---none of the scripts/files yet. Once everything is done, I'll publish a release.
+  <img width="2469" height="1388" alt="Screenshot 2026-12-12 211734" src="https://github.com/user-attachments/assets/76408525-2016-4840-9a5b-c3e61d40ef2e" />
+
+
+
+##FUNCTIONS THAT WORK
+<img width="766" height="422" alt="image" src="https://github.com/user-attachments/assets/55f57574-b6d8-4202-9a3c-5208b7e77a05" />
+Level Importing
+
+<img width="1838" height="1040" alt="Screenshot 2026-12-12 143049" src="https://github.com/user-attachments/assets/cca43ea0-7980-4df3-87e7-744f53c38a35" />
+Backing up/Importing your profile (so you can pick up right where you left off on RPCS3 or PS3)
+
+
+<img width="1909" height="1077" alt="Screenshot 2026-12-12 194521" src="https://github.com/user-attachments/assets/332b2730-b6de-48cd-b4a0-b1bb3bc6a7af" />
+Player 1 USB Keyboard chatting (can be enabled by pressing the "/" key (so like Roblox)
+
+<img width="1897" height="1117" alt="Screenshot 2026-12-12 194959" src="https://github.com/user-attachments/assets/23d0dabf-f5a3-421d-b691-817262b626a1" />
+(Naming level descriptions/magic mouth dialog)
+
+
+## Is there a release yet?
+
+--not yet, though I'd say that I'm about 85% done w/this.
 
 ## STILL IN DEVELOPMENT
 --Online support.
