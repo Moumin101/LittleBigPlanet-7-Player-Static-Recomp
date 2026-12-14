@@ -1,11 +1,11 @@
-# LittleBigPlanet 7-Player Static Recomp
+# LittleBigPlanet-7-Player-Static-Recomp
 This project is currently WIP: a native Windows (Direct3D 12) static recompilation of **LittleBigPlanet Game of the Year Edition (US, BCUS98208, update 1.30)**, built on [ps3recomp](https://github.com/sp00nznet/ps3recomp).
 
 
 
 ## AI USAGE (putting this at the very top so if this turns you away I completely understand)
 
--Yes, this project was assisted with AI. If this is something that does not tickle your fancy, you are completely free to not download it and use it. Unfortunately, in today's day and age, more and more people are using AI, and it has gotten to a point that when it comes down to working on projects, having an AI assist you in your work/handle extremely complicated tasks [while ensuring you give it the correct DATA and instructions, not some "hello claude. here are the files for gta6 from xbox. make it run on pc with no mistakes], makes tasks much easier.
+-Yes, this project was developed using AI. If this is something that does not tickle your fancy, you are completely free to not download it and use it. Unfortunately, in today's day and age, more and more people are using AI, and it has gotten to a point that when it comes down to working on projects, having an AI assist you in your work/handle extremely complicated tasks [while ensuring you give it the correct DATA and instructions, not some "hello claude. here are the files for gta6 from xbox. make it run on pc with no mistakes], makes tasks much easier.
 
 -The PlayStation 3 is one of the most complicated pieces of hardware architecture out there, and not using AI would have extended this project to years. I'm no fan of AI either, but considering what I have to do in my field +  my future, I don't really have much of a choice but to learn and truly discover what it's capable of. If you're someone who has managed to excel and continues to excel in this AI age, good for you, and I hope I can somehow reach your height one day.
 
@@ -19,33 +19,42 @@ The entire purpose of this project was to be able to run LittleBigPlanet on Wind
 
 (tldr: I felt bad and wanted to make sure everyone has fun).
 
+
+## CURRENT GAME REGIONS/VERSIONS SUPPORTED:
+
+-LittleBigPlanet: Game of the Year Edition (BCUS98208)
+
+(adding support for other regions of the game shouldn't' be that hard, but that's a later thing)
+
 ## PLEASE PROVIDE YOUR OWN COPY OF THE GAME
 
 - This project contains zero files related to the actual game. The installer provided creates an .exe that patches your game content to be able to run on PC.
+- (installer doesn't exist just yet. I'm workin on it, and this will be the only thing made without AI)
 
 ## A FEW EXTRA FEATURES
 
 - A few features that were created and added to this game are:
+  
+  1: Up to 7-Player multiplayer! [Play LittleBigPlanet in a way it wasn't meant to be played!]
+  
+  2: Option to increase visual output from 720p ->1440p (as long as your device is strong enough)
 
-  1: Option to increase visual output from 720p ->1440p (as long as your device is strong enough)
-
-  2: Visual 60fps (The game will visually look like its running at 60fps, but will still internally run at 30fps)
-
+  3: Visual 60fps (The game will visually look like its running at 60fps, but will still internally run at 30fps)
+  
 
 
 ## What is here
 
-- Right now this repository is a fork of [ps3recomp](https://github.com/sp00nznet/ps3recomp) and holds only ps3recomp's own code (its original README is in `README-ps3recomp.md`). The LittleBigPlanet files (patch scripts, build scripts, launchers and the investigation notes) will be added here when the project is ready for release.
+--none of the scripts/files yet. Once everything is done, I'll publish a release.
 
-## What might be coming next?
-
--At some point, I do plan on implementing Online Support. I don't really have any idea how server connections work (since that's not really what I'm studying in college), so learning how that works and implementing it will be a worthwhile task (so for now you'll have to download levels from a level archive and run them here)
+## STILL IN DEVELOPMENT
+--Online support.
 
 ## Credits
 
 - [ps3recomp](https://github.com/sp00nznet/ps3recomp) (MIT) -- the recompiler and runtime this builds on.
 - LittleBigPlanet is (c) Sony Interactive Entertainment / Media Molecule. FMOD is (c) Firelight Technologies. This project is not affiliated with or endorsed by them.
-- Claude for figuring out PS3 system architecture and how to apply it to PC, because this would have taken me years without it.
-- 
+- Claude for using ps3recomp to translate LitteBigPlanet to PC.
+  
 
 
