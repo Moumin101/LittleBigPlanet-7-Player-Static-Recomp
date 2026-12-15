@@ -77,6 +77,20 @@ The ability to connect to a custom server of your choice.
 (Online Multiplayer has not been tested yet)
 
 
+## CONTROLLER SUPPORT
+
+The following chart below contains the types of controllers that will work on this static recomp.
+
+
+| CONTROLLER NAME | SUPPORTED | MOTION SUPPORT | BLUETOOTH |
+| :--- | :---: | :---: | :---: |
+| Playstation 3 Controller (DS3) | Y | Y | Y |
+| PlayStation 4 Controller (DS4) | Y | Y | Y |
+| Nintendo Switch Pro Controller | Y | Y | Y |
+| Nintendo Switch 2 Pro Controller | Y | Y | N (USB ONLY) |
+| Xbox Controller | Y | N | Y |
+
+
 ## Is there a release yet?
 
 --not yet, though I'd say that I'm about 85% done w/this.
