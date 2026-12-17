@@ -98,6 +98,12 @@ The following chart below contains the types of controllers that will work on th
 ## STILL IN DEVELOPMENT
 --Online support (Currently in: Testing Phase)
 
+<img width="1748" height="819" alt="image" src="https://github.com/user-attachments/assets/20691ba5-3e02-4917-82a6-c066da487595" />
+
+
+
+--On-screen text translation (translating all levels with text not in the player's native language to their language)
+
 --From what I've gathered from testing, it's possible to use RPCN to connect to custom servers (which is crazy), and I've been able to successfully connect to a custom server.
 --It uses Patchwork's security protection, so if you plan on playing with friends, make sure that they have the correct room password.
 
@@ -106,6 +112,7 @@ The following chart below contains the types of controllers that will work on th
 - [ps3recomp](https://github.com/sp00nznet/ps3recomp) (MIT) -- the recompiler and runtime this builds on.
 - LittleBigPlanet is (c) Sony Interactive Entertainment / Media Molecule. FMOD is (c) Firelight Technologies. This project is not affiliated with or endorsed by them.
 - Claude for using ps3recomp to translate LitteBigPlanet to PC.
+- RPCS3 development team for RPCN being opensource/RPCS3 in general.
 - Discord users BAUDELAIRE and COOLGAMER for testing out builds of the recomp (so I can use the performance logs to optimize the game run on as many laptops/PC's as possible)
 
 
