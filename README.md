@@ -96,9 +96,22 @@ The following chart below contains the types of controllers that will work on th
 --not yet, though I'd say that I'm about 85% done w/this.
 
 ## STILL IN DEVELOPMENT
---Online support (Currently in: Testing Phase)
+--Online support (Currently in: Testing Phase. Almost done, though!) [12/18/2024]
 
 <img width="1748" height="819" alt="image" src="https://github.com/user-attachments/assets/20691ba5-3e02-4917-82a6-c066da487595" />
+
+
+
+<img width="1266" height="705" alt="Screenshot 2026-12-18 140031" src="https://github.com/user-attachments/assets/d8cde9cf-b005-46c1-b0c6-f795fc9a4240" />
+
+
+
+<img width="1266" height="709" alt="image" src="https://github.com/user-attachments/assets/d41d3af0-5d3e-4420-993e-d2833d6b37d4" />
+
+
+
+<img width="1249" height="704" alt="Screenshot 2026-12-18 140758" src="https://github.com/user-attachments/assets/1a1ff56b-194f-46cb-8681-774278f2320b" />
+
 
 
 
