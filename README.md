@@ -158,6 +158,7 @@ The following chart below contains the types of controllers that will work on th
 
 --not yet, though I'd say that I'm about 95% done with this (updated 12/27/2026)
 
+## CREDITS
 
 - [ps3recomp](https://github.com/sp00nznet/ps3recomp) (MIT) -- the recompiler and runtime this builds on.
 - LittleBigPlanet is (c) Sony Interactive Entertainment / Media Molecule. FMOD is (c) Firelight Technologies. This project is not affiliated with or endorsed by them.
