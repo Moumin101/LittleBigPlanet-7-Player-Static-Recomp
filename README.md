@@ -20,16 +20,50 @@ The entire purpose of this project was to be able to run LittleBigPlanet on Wind
 [aka: i felt bad and wanted a way for my friends to be included]
 
 
+## SYSTEM SPECS REQUIREMENT
+
+|              | Minimum                                                | Tested on (weakest device)            |
+|--------------|--------------------------------------------------------|---------------------------------------|
+| Processor    | 4 cores / 8 threads, Intel 11th gen Core i5 or similar | Intel Core i5-1135G7                  |
+| Graphics     | DirectX 12, Intel Iris Xe or better                    | Intel Iris Xe (built into processor)  |
+| Memory (RAM) | 8 GB (16 GB recommended)                               | 16 GB                                 |
+| Storage      | 12 GB free                                             | -                                     |
+| System       | Windows 10 or 11, 64-bit                               | Windows 11                            |
+
+This is the weakest device I tested, at 720p and plugged in. Lighter story levels run at
+30 FPS, and heavier ones like The Wedding Reception slow down to around 20-25 FPS
+in places. Online play and sessions with many players would require a stronger device to ensure that all players have a (reasonably) smooth online session.
+
+If you're playing on a laptop, play with the battery plugged in, or else game performance WILL drop.
+
+The processor is roughly equivalent to a desktop Core i7 from about 2016-2017.
+
+The graphics card on the weakest laptop is equivalent to a GTX 750  Ti.
+
+(as long as your device has better specs than what's listed above, then you'll be fine.)
+
+
+
+*The game itself uses about 2 GB of RAM(average RAM usage across 135 sessions is exactly 1.95GB), 
+with the potential to reach 3GB (extremely rare). The reason why 8 GB/16 GB is recommended is so that 
+there is enough GB remaining for the device of your choice to run all other OS systems.
+
+
+
+
+
+
 ## CURRENT GAME REGIONS/VERSIONS SUPPORTED:
 
 -LittleBigPlanet: Game of the Year Edition (BCUS98208)
 
-(adding support for other regions of the game shouldn't' be that hard, but that's a later thing)
+(adding support for other regions of the game shouldn't be that hard, but that's a later thing)
+
 
 ## PLEASE PROVIDE YOUR OWN COPY OF THE GAME
 
-- This project contains zero files related to the actual game. The installer (when it's released) provided creates an .exe that patches your game content to be able to run on PC.
-- (installer doesn't exist just yet. I'm workin on it, and this will be the only thing made without AI)
+- This project contains zero files related to the actual game. The launcher provided creates an .exe that patches your game content to be able to run on PC.
+
 
 ## A FEW EXTRA FEATURES
 
@@ -38,13 +72,21 @@ The entire purpose of this project was to be able to run LittleBigPlanet on Wind
   1: Up to 7-Player multiplayer! [Play LittleBigPlanet in a way it wasn't meant to be played!]
   <img width="2157" height="1348" alt="7PresentPlayers" src="https://github.com/user-attachments/assets/92231f33-cd34-4472-8d0d-3daa1ab90b09" />
 
-<img width="352" height="282" alt="image" src="https://github.com/user-attachments/assets/3cab92df-b424-4e6d-a88f-10f2988ac692" />
+  <img width="352" height="282" alt="image" src="https://github.com/user-attachments/assets/3cab92df-b424-4e6d-a88f-10f2988ac692" />
+
+
 
 (yes this means that the score pie also supports up to 7 players)
 
+
+
 https://youtu.be/VJN-LZO8U8g?si=tUYnjff8M94Ctn6n
 
+
+
 (Gameplay footage from an earlier slightly less stable build)
+
+
 
 (All players in the video are controlled with one controller.)
 
@@ -52,6 +94,8 @@ https://youtu.be/VJN-LZO8U8g?si=tUYnjff8M94Ctn6n
 
     
   2: Option to increase visual output from 720p ->1440p and Visual 60fps support
+
+
 
   <img width="2469" height="1388" alt="Screenshot 2026-12-12 211734" src="https://github.com/user-attachments/assets/76408525-2016-4840-9a5b-c3e61d40ef2e" />
 
@@ -62,14 +106,17 @@ https://youtu.be/VJN-LZO8U8g?si=tUYnjff8M94Ctn6n
 
  3: Auto-Translation for online levels
 
-
-<img width="1376" height="838" alt="image" src="https://github.com/user-attachments/assets/d688a783-1224-4b14-8dba-c57692fd6b51" />
 (original dialogue)
+<img width="1376" height="838" alt="image" src="https://github.com/user-attachments/assets/d688a783-1224-4b14-8dba-c57692fd6b51" />
 
 
 
-<img width="1526" height="819" alt="image" src="https://github.com/user-attachments/assets/6d5efa5e-b0b2-4ae4-aad9-4cbe14680f3f" />
+
+
+
 (same dialogue auto-translated to french)
+<img width="1526" height="819" alt="image" src="https://github.com/user-attachments/assets/6d5efa5e-b0b2-4ae4-aad9-4cbe14680f3f" />
+
 
 
 
