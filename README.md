@@ -11,13 +11,13 @@ This project is currently WIP: a native Windows (Direct3D 12) static recompilati
 
 -Of course, every time a change is made, I make sure to learn what was changed and why (instead of accepting every change blindly).
 
--The only parts of this project that are completely AI free are the patcher(installer? at this point I haven't fully decided either but it's going to be one or the other).
+-The only part of this project that is mostly AI-free is the launcher.
 
 ## What's the purpose of this project?
 
-The entire purpose of this project was to be able to run LittleBigPlanet on Windows, while increasing the maximum playercount from 4 to 7. I introduced LittleBigPlanet to my college friend group, and I always felt bad when one of them would ask to play LittleBigPlanet, I would end up having to decide who gets to play and who has to sit out. Now, that won't be the case, and we can all (hopefully) have fun without feeling left out.
+The entire purpose of this project was to be able to run LittleBigPlanet on Windows, while increasing the maximum playercount from 4 to 7. I introduced LittleBigPlanet to my college friend group, and I always felt bad when one of them would ask to play LittleBigPlanet, I would end up having to decide who gets to play and who has to sit out. Now with the existence of this project, no one will be left out anymore.
 
-(tldr: I felt bad and wanted to make sure everyone has fun).
+[aka: i felt bad and wanted a way for my friends to be included]
 
 
 ## CURRENT GAME REGIONS/VERSIONS SUPPORTED:
@@ -49,10 +49,49 @@ https://youtu.be/VJN-LZO8U8g?si=tUYnjff8M94Ctn6n
 (All players in the video are controlled with one controller.)
 
 
+
     
   2: Option to increase visual output from 720p ->1440p and Visual 60fps support
 
   <img width="2469" height="1388" alt="Screenshot 2026-12-12 211734" src="https://github.com/user-attachments/assets/76408525-2016-4840-9a5b-c3e61d40ef2e" />
+
+
+
+
+
+
+ 3: Auto-Translation for online levels
+
+
+<img width="1376" height="838" alt="image" src="https://github.com/user-attachments/assets/d688a783-1224-4b14-8dba-c57692fd6b51" />
+(original dialogue)
+
+
+
+<img width="1526" height="819" alt="image" src="https://github.com/user-attachments/assets/6d5efa5e-b0b2-4ae4-aad9-4cbe14680f3f" />
+(same dialogue auto-translated to french)
+
+
+
+I apologize if all translations are not 100% accurate!!!!
+
+
+
+
+4: Mod Support (clothes + custom music)
+
+
+<img width="1460" height="819" alt="image" src="https://github.com/user-attachments/assets/05b7adba-6a52-4d0d-aae8-a5d0ba2e35dc" />
+
+(the way custom music works is that it has to download itself locally to the player (+any other players in an online lobby). While it downloads, the game auto-picks a random song that acts as a place holder until the song finishes downloading. Once it is done downloading, the place-holder song will fade out, and the custom audio will begin to play.)
+
+
+
+
+<img width="1868" height="1070" alt="image" src="https://github.com/user-attachments/assets/0530bf01-50d0-4f88-ad90-01fffcd2652a" />
+
+
+
 
 
 
@@ -68,35 +107,20 @@ Backing up/Importing your profile (so you can pick up right where you left off o
 <img width="1909" height="1077" alt="Screenshot 2026-12-12 194521" src="https://github.com/user-attachments/assets/332b2730-b6de-48cd-b4a0-b1bb3bc6a7af" />
 Player 1 USB Keyboard chatting (can be enabled by pressing the "/" key (so like Roblox)
 
+
+
 <img width="1897" height="1117" alt="Screenshot 2026-12-12 194959" src="https://github.com/user-attachments/assets/23d0dabf-f5a3-421d-b691-817262b626a1" />
 (Naming level descriptions/magic mouth dialog)
 
-The ability to connect to a custom server of your choice.
 
-<img width="1918" height="1080" alt="image" src="https://github.com/user-attachments/assets/efc488a1-bcfe-46ef-a38e-b8ba67fc6b7f" />
-(Online Multiplayer has not been tested yet)
+Image Import Tool [PLACEHOLDER GRAPHIC]
 
 
-## CONTROLLER SUPPORT
-
-The following chart below contains the types of controllers that will work on this static recomp.
+<img width="670" height="450" alt="image" src="https://github.com/user-attachments/assets/2873718c-3c90-49af-94ca-17db240fb15a" />
 
 
-| CONTROLLER NAME | SUPPORTED | MOTION SUPPORT | BLUETOOTH |
-| :--- | :---: | :---: | :---: |
-| Playstation 3 Controller (DS3) | Y | Y | Y |
-| PlayStation 4 Controller (DS4) | Y | Y | Y |
-| Nintendo Switch Pro Controller | Y | Y | Y |
-| Nintendo Switch 2 Pro Controller | Y | Y | N (USB ONLY) |
-| Xbox Controller | Y | N | Y |
 
-
-## Is there a release yet?
-
---not yet, though I'd say that I'm about 85% done w/this.
-
-## STILL IN DEVELOPMENT
---Online support (Currently in: Testing Phase. Almost done, though!) [12/18/2024]
+ Online support 
 
 <img width="1748" height="819" alt="image" src="https://github.com/user-attachments/assets/20691ba5-3e02-4917-82a6-c066da487595" />
 
@@ -114,13 +138,26 @@ The following chart below contains the types of controllers that will work on th
 
 
 
+(Please note: LBP use P2P connections. On the PS3 (and PS4 technically), all players were at the mercy of the player with the worst internet in the room. Because of this now existing on PC, all players are now at the mercy of the player with the worst wifi, or the player with the worst specs. I've tried everything I could to make online play as smooth as possible, but there are some things that are just out of my (and to an extent, *your* control)
 
---On-screen text translation (translating all levels with text not in the player's native language to their language)
+## CONTROLLER SUPPORT
 
---From what I've gathered from testing, it's possible to use RPCN to connect to custom servers (which is crazy), and I've been able to successfully connect to a custom server.
---It uses Patchwork's security protection, so if you plan on playing with friends, make sure that they have the correct room password.
+The following chart below contains the types of controllers that will work on this static recomp.
 
-## Credits
+
+| CONTROLLER | SUPPORTED | MOTION SUPPORT | BLUETOOTH |
+| :--- | :---: | :---: | :---: |
+| Playstation 3 Controller (DS3) | Y | Y | Y |
+| PlayStation 4 Controller (DS4) | Y | Y | Y |
+| Nintendo Switch Pro Controller | Y | Y | Y |
+| Nintendo Switch 2 Pro Controller | Y | Y | N (USB ONLY) |
+| Xbox Controller | Y | N | Y |
+
+
+## Is there a release yet?
+
+--not yet, though I'd say that I'm about 95% done with this (updated 12/27/2026)
+
 
 - [ps3recomp](https://github.com/sp00nznet/ps3recomp) (MIT) -- the recompiler and runtime this builds on.
 - LittleBigPlanet is (c) Sony Interactive Entertainment / Media Molecule. FMOD is (c) Firelight Technologies. This project is not affiliated with or endorsed by them.
