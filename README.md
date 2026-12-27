@@ -30,7 +30,7 @@ The entire purpose of this project was to be able to run LittleBigPlanet on Wind
 | Storage      | 12 GB free                                             | -                                     |
 | System       | Windows 10 or 11, 64-bit                               | Windows 11                            |
 
-This is the weakest device I tested, at 720p and plugged in. Lighter story levels run at
+This is the weakest device I had on hand and tested, at 720p and plugged in. Lighter story levels run at
 30 FPS, and heavier ones like The Wedding Reception slow down to around 20-25 FPS
 in places. Online play and sessions with many players would require a stronger device to ensure that all players have a (reasonably) smooth online session.
 
