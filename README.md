@@ -34,15 +34,16 @@ This is the weakest device I tested, at 720p and plugged in. Lighter story level
 30 FPS, and heavier ones like The Wedding Reception slow down to around 20-25 FPS
 in places. Online play and sessions with many players would require a stronger device to ensure that all players have a (reasonably) smooth online session.
 
-If you're playing on a laptop, play with the battery plugged in, or else game performance WILL drop.
+If you're playing on a laptop, play with the battery plugged in, or else game performance  
+WILL drop.
 
-The processor is roughly equivalent to a desktop Core i7 from about 2016-2017.
+The processor is simiar to a desktop Core i7 from about 2016-2017, and the graphics card is
+similar to a GTX 750 Ti (these are estimates and not actual tests.)
 
-The graphics card on the weakest laptop is equivalent to a GTX 750  Ti.
+(as long as your device has better specs than what's listed above, then story levels with 1-4 players should be fine.)
 
-(as long as your device has better specs than what's listed above, then you'll be fine.)
-
-
+Your processor must support AVX2 and BMI2 (Intel Core 4th gen or newer, or any
+AMD Ryzen should be fine)
 
 *The game itself uses about 2 GB of RAM(average RAM usage across 135 sessions is exactly 1.95GB), 
 with the potential to reach 3GB (extremely rare). The reason why 8 GB/16 GB is recommended is so that 
