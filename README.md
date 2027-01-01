@@ -210,7 +210,11 @@ The following chart below contains the types of controllers that will work on th
 -What's left to do now is:
 
 optimization (making the game run as smoothly as possible, especially on laptops that have integrated graphics)
+
+
 -a full run of everything w/multiple players to ensure that there are little to no fps drops
+
+
 -graphics overhaul (if it wasn't obvious enough, some pictures on here are AI-generated placeholders. Once I'm done with everything above, I plan to remake them as I heavily dislike the use of AI-generated art)
 
 ## CREDITS
