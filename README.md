@@ -1,6 +1,6 @@
 # LittleBigPlanet-7-Player-Static-Recomp
-This project is currently WIP: a native Windows (Direct3D 12) static recompilation of **LittleBigPlanet Game of the Year Edition (US, BCUS98208, update 1.30)**, built on [ps3recomp](https://github.com/sp00nznet/ps3recomp).
 
+Hello!!! Welcome to the github page for the LittleBigPlanet 1 recompilation.
 
 
 ## AI USAGE (putting this at the very top so if this turns you away I completely understand)
@@ -45,9 +45,10 @@ similar to a GTX 750 Ti (these are estimates and not actual tests.)
 Your processor must support AVX2 and BMI2 (Intel Core 4th gen or newer, or any
 AMD Ryzen should be fine)
 
+
 *The game itself uses about 2 GB of RAM(average RAM usage across 135 sessions is exactly 1.95GB), 
 with the potential to reach 3GB (extremely rare). The reason why 8 GB/16 GB is recommended is so that 
-there is enough GB remaining for the device of your choice to run all other OS systems.
+there is enough GB remaining for the device of your choice to run all other OS functions.
 
 
 
@@ -204,7 +205,13 @@ The following chart below contains the types of controllers that will work on th
 
 ## Is there a release yet?
 
---not yet, though I'd say that I'm about 95% done with this (updated 12/27/2026)
+--not yet, though I'd say that I'm about 90% done (1/1/2027.)
+
+-What's left to do now is:
+
+optimization (making the game run as smoothly as possible, especially on laptops that have integrated graphics)
+-a full run of everything w/multiple players to ensure that there are little to no fps drops
+-graphics overhaul (if it wasn't obvious enough, some pictures on here are AI-generated placeholders. Once I'm done with everything above, I plan to remake them as I heavily dislike the use of AI-generated art)
 
 ## CREDITS
 
